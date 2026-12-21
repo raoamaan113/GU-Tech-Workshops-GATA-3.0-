@@ -1,0 +1,117 @@
+{
+  "name": "Rao Muhammad Amaan",
+  "email": "raoamaan2003@gmail.com",
+  "objective": "7th-semester BSCS student focused on AI, machine learning, and Agentic AI, with hands-on Python, FastAPI, and Flutter experience. Seeking internship and trainee roles. Long-term goal: AI Engineer and Agentic AI Developer.",
+  "education": [
+    {
+      "degree": "BS in Computer Science",
+      "institution": "Muhammad Ali Jinnah University, Karachi"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Agentic AI Intern",
+      "organization": "Visa Bridge"
+    },
+    {
+      "role": "Data Science Intern",
+      "organization": "Kandaroo Ventures (Skilled Score program)",
+      "work": [
+        "Classification and customer churn prediction",
+        "Time series forecasting and sales forecasting",
+        "NLP and sentiment analysis",
+        "Clustering and customer segmentation",
+        "A/B testing"
+      ]
+    },
+    {
+      "role": "Intern",
+      "organization": "Inter Service Public Relations (ISPR)",
+      "work": [
+        "Sessions with senior officers and experts on strategic communication",
+        "Built communication, analytical, teamwork, and leadership skills"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "ML Navigator (Final Year Project, Group Lead)",
+      "description": "AI-powered AutoML platform that automates the end-to-end ML workflow with explainable AI and an ML Learning Hub; Python FastAPI service, REST APIs, SQL Server backend, and a 21-screen Flutter app design (in progress)"
+    },
+    {
+      "title": "AI-Powered Space Mission Briefing Agent",
+      "description": "Autonomous LLM-based research and report-generation agent built with Python, CrewAI, Ollama, and Llama 3"
+    },
+    {
+      "title": "Pakistan Tourism RAG Chatbot",
+      "description": "RAG-based chatbot with LLM integration, team project for a Generative AI course"
+    },
+    {
+      "title": "Plant Disease Detection System",
+      "description": "Computer vision system that detects plant diseases from uploaded photos and recommends treatments (AI course)"
+    },
+    {
+      "title": "Personal Portfolio Website",
+      "description": "Responsive portfolio built with HTML, CSS, JavaScript, Three.js, GSAP, and Supabase"
+    },
+    {
+      "title": "Academic Projects",
+      "description": "University Management System (C++, OOP), Parking Management System (DSA), Railway Management System (UML)"
+    }
+  ],
+  "skills": {
+    "ai_and_data": [
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision",
+      "Time Series Forecasting",
+      "Data Science",
+      "Agentic AI",
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "LangGraph",
+      "CrewAI",
+      "Ollama",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn"
+    ],
+    "languages": [
+      "Python",
+      "SQL",
+      "C++",
+      "C#",
+      "Dart",
+      "JavaScript"
+    ],
+    "web": [
+      "HTML",
+      "CSS",
+      "FastAPI",
+      "RESTful APIs",
+      "Flutter",
+      "Three.js",
+      "GSAP",
+      "Supabase"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Jira",
+      "Microsoft SQL Server",
+      "VS Code",
+      "Visual Studio"
+    ]
+  },
+  "certifications": [
+    "DataCamp Certified Data Scientist Associate",
+    "Solving Problems with Creative and Critical Thinking, IBM (2025)",
+    "Online Public Speaking (2-Month Course), Al-Midrar Institute",
+    "Aspire Leadership Program"
+  ],
+  "training": [
+    "Digital Skill Training Program (App Development), SEDF, at NASTP"
+  ]
+}
